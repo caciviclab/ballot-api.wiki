@@ -10,10 +10,6 @@ These users have access to all the ballot data. They contribute new ballot infor
 
 These users can add new users and add users to groups. They act as recruiters to setup new contributors on the site.
 
-### admin
-
-These users can create new groups and assign permissions. These users work with others to create new groups as needed.
-
 ## Adding new users
 
 managers and admins can add new users. First generate a random password for the user and fill out the [add new user form](https://caciviclab-ballot-api.herokuapp.com/admin/auth/user/add/). Click "Save and continue editing".
